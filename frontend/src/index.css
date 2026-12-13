@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+.animate-power-flow {
+  stroke-dasharray: 10 8;
+  animation: flowDash var(--flow-duration, 1.2s) linear infinite;
+}
